@@ -1,1 +1,71 @@
 @import "tailwindcss";
+
+:root,
+[data-theme="night"] {
+    --canvas: #14121f;
+    --card: #1e1b2e;
+    --line: #332f4a;
+    --ink: #ede9f6;
+    --muted: #bdb7d4;
+    --accent: #f4a259;
+    --mint: #7fd1ae;
+    --sky: #1b1838;
+    --far: #37335c;
+    --near: #25223f;
+    --ground: #191730;
+    --snow: #b9b4da;
+    --tree: #2f5a55;
+}
+
+[data-theme="day"] {
+    --canvas: #f4f8fc;
+    --card: #ffffff;
+    --line: #cbd7e6;
+    --ink: #1d2433;
+    --muted: #4a5568;
+    --accent: #9a4a0c;
+    --mint: #176b4d;
+    --sky: #bfe3f7;
+    --far: #8fafd0;
+    --near: #5e86a8;
+    --ground: #7db58a;
+    --snow: #ffffff;
+    --tree: #2f7a52;
+}
+
+@theme inline {
+    --color-canvas: var(--canvas);
+    --color-card: var(--card);
+    --color-line: var(--line);
+    --color-ink: var(--ink);
+    --color-muted: var(--muted);
+    --color-accent: var(--accent);
+    --color-mint: var(--mint);
+    --color-sky: var(--sky);
+    --color-far: var(--far);
+    --color-near: var(--near);
+    --color-ground: var(--ground);
+    --color-snow: var(--snow);
+    --color-tree: var(--tree);
+
+    --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+    --font-display: "Space Grotesk Variable", system-ui, sans-serif;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+    body {
+        @apply bg-canvas text-ink font-mono leading-relaxed;
+    }
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            scroll-behavior: auto;
+        }
+        * {
+            animation: none !important;
+            transition: none !important;
+        }
+    }
+}

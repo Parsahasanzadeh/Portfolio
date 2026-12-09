@@ -1,0 +1,16 @@
+{
+    "hero": { "title": "Hi, I'm Parsa", "subtitle": "Junior front-end developer." },
+    "about": "I'm learning front-end development...",
+    "skills": ["HTML", "CSS", "JavaScript", "React", "Tailwind CSS", "Git"],
+    "projects": [
+        {
+            "id": "todo-app",
+            "name": "todo-app",
+            "text": "...",
+            "tech": ["JavaScript", "Tailwind"],
+            "demo": "",
+            "code": ""
+        }
+    ],
+    "contact": { "email": "", "github": "", "linkedin": "" }
+}
