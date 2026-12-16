@@ -1,9 +1,12 @@
-import React from "react";
+import Header from './sections/Header/Header'
+import ThemeProvider from './Context/ThemeContext/ThemeContext'
 
 export default function App() {
-    return (
-        <div>
-            <h1 className="p-8 text-3xl font-bold text-orange-400">Hello Parsa</h1>
-        </div>
-    );
+  return (
+    <>
+      <ThemeProvider>
+        <Header />
+      </ThemeProvider>
+    </>
+  )
 }
