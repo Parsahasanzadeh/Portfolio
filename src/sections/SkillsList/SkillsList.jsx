@@ -10,7 +10,7 @@ export default function SkillsList() {
         {skills.map((skill) => {
           return (
             <span key={skill} className="me-4 text-lg text-mint">
-              .{skill}{' '}
+              .{skill}
             </span>
           )
         })}

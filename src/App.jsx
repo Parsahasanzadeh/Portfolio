@@ -4,6 +4,7 @@ import Header from './Sections/Header/Header'
 import About from './sections/About/About'
 import Projects from './sections/Projects/Projects'
 import SkillsList from './sections/SkillsList/SkillsList'
+import Contact from './sections/Contact/Contact'
 
 export default function App() {
   return (
@@ -14,6 +15,7 @@ export default function App() {
           <About />
           <Projects />
           <SkillsList />
+          <Contact />
         </Container>
       </ThemeProvider>
     </>
