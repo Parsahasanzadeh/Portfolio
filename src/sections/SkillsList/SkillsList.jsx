@@ -6,10 +6,10 @@ export default function SkillsList() {
   return (
     <div className="mb-6 px-8" id="skills">
       <SectionHeading title={'skills --list'} />
-      <div>
+      <div className="flex w-full flex-wrap">
         {skills.map((skill) => {
           return (
-            <span key={skill} className="me-4 text-lg text-mint">
+            <span key={skill} className="my-2 me-4 text-lg text-mint">
               .{skill}
             </span>
           )
