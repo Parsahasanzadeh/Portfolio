@@ -1,4 +1,4 @@
-import content from '../../Data/content.json'
+import content from '../../data/content.json'
 import MountainScene from '../MountainScene/MountainScene'
 
 export default function Hero() {
