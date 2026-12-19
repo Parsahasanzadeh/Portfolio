@@ -8,7 +8,7 @@ const links = [
 
 export default function Contact() {
   return (
-    <div className="px-8">
+    <div className="px-8" id="contact">
       <SectionHeading title={'contact Parsa'} />
       <div className="rounded-2xl border border-line bg-card p-8">
         {links.map((link) => {

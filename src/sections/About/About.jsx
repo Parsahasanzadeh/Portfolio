@@ -2,7 +2,7 @@ import SectionHeading from '../../Components/SectionHeading/SectionHeading'
 
 export default function About() {
   return (
-    <div className="px-8">
+    <div className="px-8" id="about">
       <SectionHeading title={'cat about.md'} />
       <div className="rounded-2xl border border-line bg-card p-8">
         <p>
